@@ -28,9 +28,9 @@ Island Crew ("nosotros", "la app") conecta a trabajadores de hostelería con res
 
 ## 4. Tus derechos
 
-- Podés editar o borrar tu perfil, tus fotos y tu ubicación en cualquier momento desde la app.
-- Podés eliminar tu cuenta por completo desde Perfil → Eliminar cuenta. Esto borra de forma permanente tu perfil, matches, mensajes y valoraciones.
-- Podés bloquear o reportar a otro usuario desde el chat.
+- Puedes editar o borrar tu perfil, tus fotos y tu ubicación en cualquier momento desde la app.
+- Puedes eliminar tu cuenta por completo desde Perfil → Eliminar cuenta. Esto borra de forma permanente tu perfil, matches, mensajes y valoraciones.
+- Puedes bloquear o reportar a otro usuario desde el chat.
 
 ## 5. Menores de edad
 
